@@ -1,0 +1,178 @@
+{
+  "issue_date": "2026-12-03",
+  "meta": {
+    "run_id": "47107169986",
+    "issued_at": "2026-12-03T12:36:17.740827+00:00",
+    "last_observed": "2026-12-02"
+  },
+  "rows": [
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-04",
+      "horizon": 1,
+      "point": 17.6,
+      "lo": 11.259999999999998,
+      "hi": 21.53
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-05",
+      "horizon": 2,
+      "point": 24.2,
+      "lo": 17.859999999999996,
+      "hi": 28.13
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-06",
+      "horizon": 3,
+      "point": 21.3,
+      "lo": 14.959999999999997,
+      "hi": 25.23
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-07",
+      "horizon": 4,
+      "point": 17.2,
+      "lo": 10.859999999999996,
+      "hi": 21.13
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-08",
+      "horizon": 5,
+      "point": 22.8,
+      "lo": 16.459999999999997,
+      "hi": 26.73
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-09",
+      "horizon": 6,
+      "point": 22.7,
+      "lo": 16.359999999999996,
+      "hi": 26.63
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-10",
+      "horizon": 7,
+      "point": 14.2,
+      "lo": 6.959999999999996,
+      "hi": 18.599999999999998
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-04",
+      "horizon": 1,
+      "point": 22.7,
+      "lo": 18.7,
+      "hi": 26.199999999999996
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-05",
+      "horizon": 2,
+      "point": 22.7,
+      "lo": 17.989999999999995,
+      "hi": 26.020000000000003
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-06",
+      "horizon": 3,
+      "point": 22.7,
+      "lo": 17.05,
+      "hi": 27.0
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-07",
+      "horizon": 4,
+      "point": 22.7,
+      "lo": 17.169999999999995,
+      "hi": 27.310000000000002
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-08",
+      "horizon": 5,
+      "point": 22.7,
+      "lo": 17.24,
+      "hi": 27.110000000000003
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-09",
+      "horizon": 6,
+      "point": 22.7,
+      "lo": 16.359999999999996,
+      "hi": 26.63
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-10",
+      "horizon": 7,
+      "point": 22.7,
+      "lo": 16.08,
+      "hi": 26.14
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-04",
+      "horizon": 1,
+      "point": 22.609875749427395,
+      "lo": 18.758205926445097,
+      "hi": 25.494805739693263
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-05",
+      "horizon": 2,
+      "point": 22.80288603740719,
+      "lo": 17.638394622803858,
+      "hi": 25.91732598154071
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-06",
+      "horizon": 3,
+      "point": 20.096532825291668,
+      "lo": 14.489986384250525,
+      "hi": 23.567617285846875
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-07",
+      "horizon": 4,
+      "point": 19.064201325252583,
+      "lo": 14.08051945184622,
+      "hi": 22.62778599067562
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-08",
+      "horizon": 5,
+      "point": 18.14981576546451,
+      "lo": 13.353755179041977,
+      "hi": 21.53704514531939
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-09",
+      "horizon": 6,
+      "point": 18.648276753774653,
+      "lo": 13.283120357384139,
+      "hi": 22.10229022412194
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-10",
+      "horizon": 7,
+      "point": 18.173038825536803,
+      "lo": 13.920151721948702,
+      "hi": 21.394329068606094
+    }
+  ]
+}
