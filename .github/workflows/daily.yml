@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.redeploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -64,6 +64,15 @@ jobs:
       - name: Deploy to Pages
         id: deploy
         if: steps.site.outputs.exit_code == '0'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      # GitHub's artifact API sometimes fails for a moment; try once more. A second failure fails the job.
+      - name: Wait before retrying the Pages deploy
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 120
+      - name: Retry the Pages deploy
+        id: redeploy
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
       - name: Fail the job if the daily run or the site build failed
         if: ${{ !cancelled() }}

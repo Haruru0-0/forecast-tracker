@@ -11,5 +11,5 @@ See [[features-built]] and [[gotchas]]. Python 3.12, package `src/ftracker`, tes
 - `scripts/render_readme.py` rewrites the results block in the README; `scripts/commit_and_push.sh` does the CI commit.
 
 ## CI (`.github/workflows/`)
-- `daily.yml`: cron `17 10 * * *`, only on `main`, one run at a time and never cancelled; pulls data, issues forecasts, scores, builds the site and deploys to GitHub Pages. Needs the `EIA_API_KEY` repository secret.
+- `daily.yml`: cron `17 10 * * *`, only on `main`, one run at a time and never cancelled; pulls data, issues forecasts, scores, builds the site and deploys to GitHub Pages (a failed deploy is retried once after 120 s; a second failure turns the run red). Source requests go through `sources.get_json`: 5 attempts, 60 s timeout, 5/10/20/40 s waits. Needs the `EIA_API_KEY` repository secret.
 - `ci.yml`: tests and the immutability check. `mirror-to-gitlab.yml`: standard mirror (push and nightly).

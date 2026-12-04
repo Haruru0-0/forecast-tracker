@@ -57,7 +57,7 @@ def test_http_failure_retries_then_raises_source_error():
     responses.add(responses.GET, openmeteo.AIR_URL, status=500)
     with pytest.raises(SourceError):
         openmeteo.fetch_air_quality(LAT, LON, TZ, date(2026, 10, 30), date(2026, 11, 1))
-    assert len(responses.calls) == 3
+    assert len(responses.calls) == 5
 
 
 @responses.activate

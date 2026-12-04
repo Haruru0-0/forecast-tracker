@@ -129,8 +129,29 @@ def test_daily_no_step_between_daily_and_last_is_skippable_except_pages():
     d = _idx(steps, "ftracker.cli daily")
     for s in steps[d:-1]:
         if "if" in s:
-            assert str(s.get("uses", "")).startswith(("actions/upload-pages-artifact", "actions/deploy-pages"))
-            assert s["if"] == "steps.site.outputs.exit_code == '0'"
+            if s["if"] == RETRY_IF:
+                assert "sleep" in s.get("run", "") or str(s.get("uses", "")).startswith("actions/deploy-pages")
+            else:
+                assert str(s.get("uses", "")).startswith(("actions/upload-pages-artifact", "actions/deploy-pages"))
+                assert s["if"] == "steps.site.outputs.exit_code == '0'"
+
+
+RETRY_IF = "steps.deploy.outcome == 'failure'"
+
+
+def test_daily_retries_the_pages_deploy_once_after_a_wait():
+    _, doc, steps = _daily()
+    deploys = [s for s in steps if str(s.get("uses", "")).startswith("actions/deploy-pages")]
+    assert len(deploys) == 2
+    first, retry = deploys
+    assert first["id"] == "deploy" and first["continue-on-error"] is True
+    # a second failure must still turn the job red
+    assert retry["if"] == RETRY_IF and "continue-on-error" not in retry
+    wait = steps[steps.index(retry) - 1]
+    assert wait["if"] == RETRY_IF and "sleep" in wait["run"]
+    assert steps.index(first) < steps.index(wait)
+    url = next(iter(doc["jobs"].values()))["environment"]["url"]
+    assert "steps.deploy.outputs.page_url" in url and f"steps.{retry['id']}.outputs.page_url" in url
 
 
 def test_commit_script_checks_rebases_and_never_forces():

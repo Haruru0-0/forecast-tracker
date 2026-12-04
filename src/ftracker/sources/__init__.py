@@ -8,9 +8,10 @@ import requests
 
 from ftracker.series import SourceError
 
-ATTEMPTS = 3
-BACKOFF_SECONDS = 1.0
-TIMEOUT_SECONDS = 30
+# The public APIs time out or answer 503 for a minute or so, so wait them out: 5, 10, 20, 40 s.
+ATTEMPTS = 5
+BACKOFF_SECONDS = 5.0
+TIMEOUT_SECONDS = 60
 
 _sleep = time.sleep  # replaced in tests
 
