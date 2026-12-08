@@ -1,0 +1,178 @@
+{
+  "issue_date": "2026-12-08",
+  "meta": {
+    "run_id": "48170751819",
+    "issued_at": "2026-12-08T21:56:36.874531+00:00",
+    "last_observed": "2026-12-07"
+  },
+  "rows": [
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-09",
+      "horizon": 1,
+      "point": 24.6,
+      "lo": 18.259999999999998,
+      "hi": 28.830000000000002
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-10",
+      "horizon": 2,
+      "point": 24.8,
+      "lo": 18.459999999999997,
+      "hi": 29.03
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-11",
+      "horizon": 3,
+      "point": 27.4,
+      "lo": 21.059999999999995,
+      "hi": 31.63
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-12",
+      "horizon": 4,
+      "point": 25.9,
+      "lo": 19.559999999999995,
+      "hi": 30.13
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-13",
+      "horizon": 5,
+      "point": 23.8,
+      "lo": 17.459999999999997,
+      "hi": 28.03
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-14",
+      "horizon": 6,
+      "point": 13.7,
+      "lo": 7.359999999999995,
+      "hi": 17.93
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-15",
+      "horizon": 7,
+      "point": 22.8,
+      "lo": 15.559999999999999,
+      "hi": 27.2
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-09",
+      "horizon": 1,
+      "point": 13.7,
+      "lo": 9.68,
+      "hi": 17.199999999999996
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-10",
+      "horizon": 2,
+      "point": 13.7,
+      "lo": 8.82,
+      "hi": 17.410000000000004
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-11",
+      "horizon": 3,
+      "point": 13.7,
+      "lo": 7.599999999999998,
+      "hi": 18.020000000000003
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-12",
+      "horizon": 4,
+      "point": 13.7,
+      "lo": 7.850000000000001,
+      "hi": 18.63000000000001
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-13",
+      "horizon": 5,
+      "point": 13.7,
+      "lo": 7.68,
+      "hi": 18.410000000000004
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-14",
+      "horizon": 6,
+      "point": 13.7,
+      "lo": 7.359999999999995,
+      "hi": 17.93
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-15",
+      "horizon": 7,
+      "point": 13.7,
+      "lo": 6.889999999999999,
+      "hi": 17.930000000000003
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-09",
+      "horizon": 1,
+      "point": 20.08411779858239,
+      "lo": 15.859430228528009,
+      "hi": 23.219621373128735
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-10",
+      "horizon": 2,
+      "point": 20.70548013961438,
+      "lo": 14.495182982077644,
+      "hi": 24.0691799793434
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-11",
+      "horizon": 3,
+      "point": 21.99160531762122,
+      "lo": 16.496286052921512,
+      "hi": 25.54825837111547
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-12",
+      "horizon": 4,
+      "point": 22.623340678251296,
+      "lo": 17.907091539976342,
+      "hi": 26.59226424198138
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-13",
+      "horizon": 5,
+      "point": 21.485067912706974,
+      "lo": 16.31254850626345,
+      "hi": 24.689645523261703
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-14",
+      "horizon": 6,
+      "point": 21.574208389953757,
+      "lo": 16.588739829512768,
+      "hi": 25.236754305548832
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-15",
+      "horizon": 7,
+      "point": 21.288069683340456,
+      "lo": 16.99585829040589,
+      "hi": 25.017484446098337
+    }
+  ]
+}
