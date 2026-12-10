@@ -1,0 +1,4 @@
+{
+  "issue_date": "2026-12-10",
+  "reason": "source error: GET <url> failed after 5 attempts: 503 Server Error: for url: <url>"
+}
