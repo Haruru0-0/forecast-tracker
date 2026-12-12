@@ -1,0 +1,178 @@
+{
+  "issue_date": "2026-12-12",
+  "meta": {
+    "run_id": "48924679831",
+    "issued_at": "2026-12-12T03:22:25.796163+00:00",
+    "last_observed": "2026-12-10"
+  },
+  "rows": [
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-13",
+      "horizon": 1,
+      "point": 53769.0,
+      "lo": 42126.6,
+      "hi": 59659.3
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-14",
+      "horizon": 2,
+      "point": 55123.0,
+      "lo": 43480.6,
+      "hi": 61013.3
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-15",
+      "horizon": 3,
+      "point": 58545.0,
+      "lo": 46902.6,
+      "hi": 64435.3
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-16",
+      "horizon": 4,
+      "point": 54882.0,
+      "lo": 43239.6,
+      "hi": 60772.3
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-17",
+      "horizon": 5,
+      "point": 57439.0,
+      "lo": 45796.6,
+      "hi": 63329.3
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-18",
+      "horizon": 6,
+      "point": 57188.0,
+      "lo": 44324.4,
+      "hi": 61214.9
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-19",
+      "horizon": 7,
+      "point": 58034.0,
+      "lo": 45170.4,
+      "hi": 62060.9
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-13",
+      "horizon": 1,
+      "point": 57439.0,
+      "lo": 52333.0,
+      "hi": 62476.5
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-14",
+      "horizon": 2,
+      "point": 57439.0,
+      "lo": 50623.6,
+      "hi": 62023.6
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-15",
+      "horizon": 3,
+      "point": 57439.0,
+      "lo": 49944.2,
+      "hi": 62451.2
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-16",
+      "horizon": 4,
+      "point": 57439.0,
+      "lo": 47864.3,
+      "hi": 62261.5
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-17",
+      "horizon": 5,
+      "point": 57439.0,
+      "lo": 45796.6,
+      "hi": 63329.3
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-18",
+      "horizon": 6,
+      "point": 57439.0,
+      "lo": 45748.6,
+      "hi": 62750.4
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-19",
+      "horizon": 7,
+      "point": 57439.0,
+      "lo": 44559.0,
+      "hi": 62379.0
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-13",
+      "horizon": 1,
+      "point": 55108.00046083824,
+      "lo": 50535.38009948774,
+      "hi": 60512.636360583914
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-14",
+      "horizon": 2,
+      "point": 57692.34644331298,
+      "lo": 52726.86375801747,
+      "hi": 63297.62820900955
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-15",
+      "horizon": 3,
+      "point": 57738.785513676485,
+      "lo": 52368.65853847899,
+      "hi": 63198.79613431742
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-16",
+      "horizon": 4,
+      "point": 56826.02699680782,
+      "lo": 50728.93191728741,
+      "hi": 62552.82199196565
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-17",
+      "horizon": 5,
+      "point": 55803.00293453853,
+      "lo": 49606.739362003915,
+      "hi": 62230.001332408756
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-18",
+      "horizon": 6,
+      "point": 56248.07533093605,
+      "lo": 48623.343960923485,
+      "hi": 63259.87707188276
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-19",
+      "horizon": 7,
+      "point": 53602.46494541276,
+      "lo": 46370.00574979137,
+      "hi": 59821.44096305506
+    }
+  ]
+}
