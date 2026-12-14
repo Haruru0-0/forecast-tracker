@@ -1,0 +1,178 @@
+{
+  "issue_date": "2026-12-14",
+  "meta": {
+    "run_id": "49194732169",
+    "issued_at": "2026-12-14T01:54:16.727938+00:00",
+    "last_observed": "2026-12-12"
+  },
+  "rows": [
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-15",
+      "horizon": 1,
+      "point": 14.8,
+      "lo": 7.889999999999999,
+      "hi": 19.03
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-16",
+      "horizon": 2,
+      "point": 13.9,
+      "lo": 6.989999999999998,
+      "hi": 18.130000000000003
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-17",
+      "horizon": 3,
+      "point": 18.6,
+      "lo": 11.69,
+      "hi": 22.830000000000002
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-18",
+      "horizon": 4,
+      "point": 18.4,
+      "lo": 11.489999999999997,
+      "hi": 22.63
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-19",
+      "horizon": 5,
+      "point": 22.4,
+      "lo": 15.489999999999997,
+      "hi": 26.63
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-20",
+      "horizon": 6,
+      "point": 23.8,
+      "lo": 16.56,
+      "hi": 28.2
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-21",
+      "horizon": 7,
+      "point": 15.1,
+      "lo": 7.859999999999997,
+      "hi": 19.5
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-15",
+      "horizon": 1,
+      "point": 22.4,
+      "lo": 16.169999999999995,
+      "hi": 26.110000000000003
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-16",
+      "horizon": 2,
+      "point": 22.4,
+      "lo": 15.979999999999997,
+      "hi": 26.94
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-17",
+      "horizon": 3,
+      "point": 22.4,
+      "lo": 15.09,
+      "hi": 28.52
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-18",
+      "horizon": 4,
+      "point": 22.4,
+      "lo": 15.18,
+      "hi": 27.110000000000003
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-19",
+      "horizon": 5,
+      "point": 22.4,
+      "lo": 15.489999999999997,
+      "hi": 26.63
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-20",
+      "horizon": 6,
+      "point": 22.4,
+      "lo": 15.589999999999998,
+      "hi": 26.630000000000003
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-21",
+      "horizon": 7,
+      "point": 22.4,
+      "lo": 15.569999999999999,
+      "hi": 26.81
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-15",
+      "horizon": 1,
+      "point": 22.341371682477256,
+      "lo": 15.494368860733298,
+      "hi": 25.676131920938502
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-16",
+      "horizon": 2,
+      "point": 23.02488103172969,
+      "lo": 17.10141989301907,
+      "hi": 26.45459091007089
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-17",
+      "horizon": 3,
+      "point": 23.468595796637352,
+      "lo": 17.59846278406861,
+      "hi": 27.43762518505213
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-18",
+      "horizon": 4,
+      "point": 21.387090455207936,
+      "lo": 16.000817178370845,
+      "hi": 25.139955464082625
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-19",
+      "horizon": 5,
+      "point": 20.424642735125598,
+      "lo": 14.63750915746905,
+      "hi": 24.00137741430671
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-20",
+      "horizon": 6,
+      "point": 18.93758694424432,
+      "lo": 13.843725198216124,
+      "hi": 22.36584194208146
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-21",
+      "horizon": 7,
+      "point": 13.374186586320336,
+      "lo": 7.647243820853048,
+      "hi": 16.739378222241307
+    }
+  ]
+}
