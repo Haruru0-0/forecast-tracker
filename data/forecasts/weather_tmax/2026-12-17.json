@@ -1,0 +1,178 @@
+{
+  "issue_date": "2026-12-17",
+  "meta": {
+    "run_id": "50102229253",
+    "issued_at": "2026-12-17T16:33:01.598753+00:00",
+    "last_observed": "2026-12-16"
+  },
+  "rows": [
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-18",
+      "horizon": 1,
+      "point": 18.4,
+      "lo": 11.579999999999998,
+      "hi": 21.96
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-19",
+      "horizon": 2,
+      "point": 22.4,
+      "lo": 15.579999999999998,
+      "hi": 25.96
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-20",
+      "horizon": 3,
+      "point": 21.0,
+      "lo": 14.18,
+      "hi": 24.560000000000002
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-21",
+      "horizon": 4,
+      "point": 11.2,
+      "lo": 4.379999999999998,
+      "hi": 14.760000000000002
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-22",
+      "horizon": 5,
+      "point": 12.9,
+      "lo": 6.079999999999999,
+      "hi": 16.46
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-23",
+      "horizon": 6,
+      "point": 17.0,
+      "lo": 10.18,
+      "hi": 20.560000000000002
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-24",
+      "horizon": 7,
+      "point": 18.5,
+      "lo": 10.86,
+      "hi": 22.999999999999996
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-18",
+      "horizon": 1,
+      "point": 17.0,
+      "lo": 10.540000000000003,
+      "hi": 20.7
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-19",
+      "horizon": 2,
+      "point": 17.0,
+      "lo": 10.25,
+      "hi": 20.7
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-20",
+      "horizon": 3,
+      "point": 17.0,
+      "lo": 10.379999999999999,
+      "hi": 21.92
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-21",
+      "horizon": 4,
+      "point": 17.0,
+      "lo": 9.600000000000001,
+      "hi": 23.2
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-22",
+      "horizon": 5,
+      "point": 17.0,
+      "lo": 9.860000000000003,
+      "hi": 21.61
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-23",
+      "horizon": 6,
+      "point": 17.0,
+      "lo": 10.18,
+      "hi": 20.560000000000002
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-24",
+      "horizon": 7,
+      "point": 17.0,
+      "lo": 10.18,
+      "hi": 20.810000000000002
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-18",
+      "horizon": 1,
+      "point": 20.34688330014948,
+      "lo": 13.475619959444753,
+      "hi": 23.373752696193204
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-19",
+      "horizon": 2,
+      "point": 21.37634230704173,
+      "lo": 14.403823650531644,
+      "hi": 24.091604835295527
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-20",
+      "horizon": 3,
+      "point": 23.024571827834222,
+      "lo": 16.769789386182488,
+      "hi": 26.686267807546574
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-21",
+      "horizon": 4,
+      "point": 20.953591545723405,
+      "lo": 15.147315073254825,
+      "hi": 24.823080574216583
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-22",
+      "horizon": 5,
+      "point": 16.415620132207287,
+      "lo": 10.811166524516164,
+      "hi": 20.229201291201516
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-23",
+      "horizon": 6,
+      "point": 21.07524273052894,
+      "lo": 15.405890654598075,
+      "hi": 24.769704392617882
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-24",
+      "horizon": 7,
+      "point": 23.04518006851737,
+      "lo": 17.46191356806667,
+      "hi": 26.907814833930686
+    }
+  ]
+}
