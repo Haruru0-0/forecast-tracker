@@ -1,0 +1,4 @@
+{
+  "issue_date": "2026-12-29",
+  "reason": "source error: GET <url> failed after 5 attempts: 429 Client Error: Too Many Requests for url: <url>"
+}

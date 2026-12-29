@@ -1,0 +1,178 @@
+{
+  "issue_date": "2026-12-29",
+  "meta": {
+    "run_id": "52580523913",
+    "issued_at": "2026-12-29T17:59:36.642419+00:00",
+    "last_observed": "2026-12-28"
+  },
+  "rows": [
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-30",
+      "horizon": 1,
+      "point": 869.375,
+      "lo": 527.3175000000001,
+      "hi": 1518.6687500000003
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2026-12-31",
+      "horizon": 2,
+      "point": 1020.3020833333334,
+      "lo": 678.2445833333334,
+      "hi": 1669.5958333333335
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2027-01-01",
+      "horizon": 3,
+      "point": 938.8125,
+      "lo": 596.7550000000001,
+      "hi": 1588.1062500000003
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2027-01-02",
+      "horizon": 4,
+      "point": 810.8645833333334,
+      "lo": 468.8070833333334,
+      "hi": 1460.1583333333335
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2027-01-03",
+      "horizon": 5,
+      "point": 601.40625,
+      "lo": 259.34875000000005,
+      "hi": 1250.7000000000003
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2027-01-04",
+      "horizon": 6,
+      "point": 316.46875,
+      "lo": 0.0,
+      "hi": 965.7625000000002
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2027-01-05",
+      "horizon": 7,
+      "point": 914.9375,
+      "lo": 481.22104166666674,
+      "hi": 1588.7104166666668
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-30",
+      "horizon": 1,
+      "point": 316.46875,
+      "lo": 96.15625000000006,
+      "hi": 570.4270833333337
+    },
+    {
+      "method": "persistence",
+      "target_date": "2026-12-31",
+      "horizon": 2,
+      "point": 316.46875,
+      "lo": 33.804166666666674,
+      "hi": 716.3887500000002
+    },
+    {
+      "method": "persistence",
+      "target_date": "2027-01-01",
+      "horizon": 3,
+      "point": 316.46875,
+      "lo": 2.066666666666663,
+      "hi": 758.0937500000001
+    },
+    {
+      "method": "persistence",
+      "target_date": "2027-01-02",
+      "horizon": 4,
+      "point": 316.46875,
+      "lo": 0.0,
+      "hi": 740.9904166666668
+    },
+    {
+      "method": "persistence",
+      "target_date": "2027-01-03",
+      "horizon": 5,
+      "point": 316.46875,
+      "lo": 3.2477777777777987,
+      "hi": 780.0539583333334
+    },
+    {
+      "method": "persistence",
+      "target_date": "2027-01-04",
+      "horizon": 6,
+      "point": 316.46875,
+      "lo": 0.0,
+      "hi": 816.0041666666668
+    },
+    {
+      "method": "persistence",
+      "target_date": "2027-01-05",
+      "horizon": 7,
+      "point": 316.46875,
+      "lo": 0.0,
+      "hi": 795.066666666667
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-30",
+      "horizon": 1,
+      "point": 628.2079786441884,
+      "lo": 324.476138801263,
+      "hi": 1027.1104187787912
+    },
+    {
+      "method": "model",
+      "target_date": "2026-12-31",
+      "horizon": 2,
+      "point": 689.402384573097,
+      "lo": 344.5325191456605,
+      "hi": 1094.1740445327453
+    },
+    {
+      "method": "model",
+      "target_date": "2027-01-01",
+      "horizon": 3,
+      "point": 933.1432751045454,
+      "lo": 578.2975955068027,
+      "hi": 1364.0833437537601
+    },
+    {
+      "method": "model",
+      "target_date": "2027-01-02",
+      "horizon": 4,
+      "point": 937.3664478035213,
+      "lo": 576.686753074145,
+      "hi": 1411.0176307512845
+    },
+    {
+      "method": "model",
+      "target_date": "2027-01-03",
+      "horizon": 5,
+      "point": 891.2942942301311,
+      "lo": 486.2231871282105,
+      "hi": 1331.0847916399384
+    },
+    {
+      "method": "model",
+      "target_date": "2027-01-04",
+      "horizon": 6,
+      "point": 578.7705022951723,
+      "lo": 201.50809605593975,
+      "hi": 1005.4086021304438
+    },
+    {
+      "method": "model",
+      "target_date": "2027-01-05",
+      "horizon": 7,
+      "point": 557.057198049279,
+      "lo": 159.83526066695129,
+      "hi": 973.8786683567665
+    }
+  ]
+}
