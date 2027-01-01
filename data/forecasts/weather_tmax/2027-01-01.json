@@ -1,0 +1,178 @@
+{
+  "issue_date": "2027-01-01",
+  "meta": {
+    "run_id": "53178582704",
+    "issued_at": "2027-01-01T18:12:42.038142+00:00",
+    "last_observed": "2026-12-31"
+  },
+  "rows": [
+    {
+      "method": "seasonal_naive",
+      "target_date": "2027-01-02",
+      "horizon": 1,
+      "point": 21.4,
+      "lo": 14.309999999999995,
+      "hi": 26.099999999999998
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2027-01-03",
+      "horizon": 2,
+      "point": 16.2,
+      "lo": 9.109999999999996,
+      "hi": 20.9
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2027-01-04",
+      "horizon": 3,
+      "point": 15.6,
+      "lo": 8.509999999999998,
+      "hi": 20.299999999999997
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2027-01-05",
+      "horizon": 4,
+      "point": 14.5,
+      "lo": 7.4099999999999975,
+      "hi": 19.2
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2027-01-06",
+      "horizon": 5,
+      "point": 16.9,
+      "lo": 9.809999999999995,
+      "hi": 21.599999999999998
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2027-01-07",
+      "horizon": 6,
+      "point": 20.2,
+      "lo": 13.109999999999996,
+      "hi": 24.9
+    },
+    {
+      "method": "seasonal_naive",
+      "target_date": "2027-01-08",
+      "horizon": 7,
+      "point": 14.4,
+      "lo": 5.889999999999997,
+      "hi": 18.799999999999997
+    },
+    {
+      "method": "persistence",
+      "target_date": "2027-01-02",
+      "horizon": 1,
+      "point": 20.2,
+      "lo": 12.879999999999999,
+      "hi": 24.110000000000003
+    },
+    {
+      "method": "persistence",
+      "target_date": "2027-01-03",
+      "horizon": 2,
+      "point": 20.2,
+      "lo": 12.149999999999997,
+      "hi": 24.960000000000004
+    },
+    {
+      "method": "persistence",
+      "target_date": "2027-01-04",
+      "horizon": 3,
+      "point": 20.2,
+      "lo": 13.399999999999999,
+      "hi": 25.6
+    },
+    {
+      "method": "persistence",
+      "target_date": "2027-01-05",
+      "horizon": 4,
+      "point": 20.2,
+      "lo": 12.769999999999998,
+      "hi": 26.440000000000005
+    },
+    {
+      "method": "persistence",
+      "target_date": "2027-01-06",
+      "horizon": 5,
+      "point": 20.2,
+      "lo": 12.599999999999998,
+      "hi": 26.02
+    },
+    {
+      "method": "persistence",
+      "target_date": "2027-01-07",
+      "horizon": 6,
+      "point": 20.2,
+      "lo": 13.109999999999996,
+      "hi": 24.9
+    },
+    {
+      "method": "persistence",
+      "target_date": "2027-01-08",
+      "horizon": 7,
+      "point": 20.2,
+      "lo": 13.16,
+      "hi": 24.330000000000005
+    },
+    {
+      "method": "model",
+      "target_date": "2027-01-02",
+      "horizon": 1,
+      "point": 18.808741669729585,
+      "lo": 11.787526328128854,
+      "hi": 21.46497216671338
+    },
+    {
+      "method": "model",
+      "target_date": "2027-01-03",
+      "horizon": 2,
+      "point": 17.760121983266256,
+      "lo": 10.259894173327694,
+      "hi": 20.785385343818128
+    },
+    {
+      "method": "model",
+      "target_date": "2027-01-04",
+      "horizon": 3,
+      "point": 19.027292242021463,
+      "lo": 11.094238987492485,
+      "hi": 21.870862931414333
+    },
+    {
+      "method": "model",
+      "target_date": "2027-01-05",
+      "horizon": 4,
+      "point": 18.69097497357118,
+      "lo": 11.119337939288755,
+      "hi": 21.61083709200513
+    },
+    {
+      "method": "model",
+      "target_date": "2027-01-06",
+      "horizon": 5,
+      "point": 18.477322827789404,
+      "lo": 11.190499552662098,
+      "hi": 21.077308979876566
+    },
+    {
+      "method": "model",
+      "target_date": "2027-01-07",
+      "horizon": 6,
+      "point": 16.91619814395351,
+      "lo": 9.52042850197118,
+      "hi": 19.959714336237152
+    },
+    {
+      "method": "model",
+      "target_date": "2027-01-08",
+      "horizon": 7,
+      "point": 19.62170039170474,
+      "lo": 12.624644346213671,
+      "hi": 22.468994937487345
+    }
+  ]
+}
